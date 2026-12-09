@@ -5,7 +5,7 @@
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>Valkjin — 构建有用的软件</title>
 <meta name="description" content="Valkjin（Chaniug），独立开发者与开源维护者。做 AI 应用、前端架构与自动化工具：广告规则聚合引擎 FilterFusion、安卓密码管理器 Vaultix、格式互转工具 bw2keepass 等开源作品。">
-<meta name="theme-color" content="#f7f5f0">
+<meta name="theme-color" content="#05070a">
 <meta name="color-scheme" content="light dark">
 <link rel="canonical" href="https://my.valk.ccwu.cc/">
 
@@ -27,11 +27,19 @@
 <link rel="apple-touch-icon" href="img/avatar.webp">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet">
 <link rel="preload" as="image" href="img/projects/filterfusion.webp">
-<link rel="stylesheet" href="css/app.css?v=2026-11-12">
+<link rel="stylesheet" href="css/app.css?v=2026-12-09">
+<script type="importmap">
+{
+  "imports": {
+    "three": "./vendor/three/build/three.module.min.js",
+    "three/addons/": "./vendor/three/examples/jsm/"
+  }
+}
+</script>
 <script>document.documentElement.classList.add('js');</script>
-<script src="js/app.js?v=2026-11-12" defer onerror="document.documentElement.classList.remove('js')"></script>
+<script src="js/app.js?v=2026-12-09" defer onerror="document.documentElement.classList.remove('js')"></script>
 
 <script type="application/ld+json">
 {
@@ -88,9 +96,18 @@
 
   <!-- ============ HERO ============ -->
   <section class="hero wrap" id="top" aria-labelledby="heroTitle">
+    <figure class="hero-planet" id="heroPlanet" data-model="media/planet.glb" data-cam-y="0.37" data-cam-z="2.5" data-parallax="true" aria-hidden="true">
+      <img class="model3d__fallback" src="img/planet-poster.webp" alt="" width="96" height="96" decoding="async">
+    </figure>
+    <div class="spin-badge" aria-hidden="true">
+      <svg viewBox="0 0 120 120" focusable="false">
+        <defs><path id="vjBadgeRing" d="M 60,60 m -44,0 a 44,44 0 1,1 88,0 a 44,44 0 1,1 -88,0" /></defs>
+        <text><textPath href="#vjBadgeRing">OPEN SOURCE · 开放协作 · VALKJIN · </textPath></text>
+      </svg>
+      <span class="spin-badge__dot"></span>
+    </div>
     <div class="hero-top">
-      <p class="eyebrow"><span class="eyebrow__dot" aria-hidden="true"></span>独立开发者 · 开源维护者</p>
-      <p class="hero-en">Independent developer, since 2018</p>
+      <p class="eyebrow"><span class="eyebrow__dot" aria-hidden="true"></span>独立开发者 · 开源维护者 · since 2018</p>
     </div>
 
     <h1 class="hero-title" id="heroTitle">构建<span class="accent">有用</span>的软件<span class="period">.</span></h1>
@@ -129,6 +146,21 @@
       <span>Scroll to explore ↓</span>
       <span>Selected work · 2026</span>
     </div>
+  </section>
+
+  <section class="showreel wrap reveal" aria-label="灵感循环短片">
+    <figure class="card inspiration-card reveal">
+      <div class="inspiration-card__media">
+        <video class="ambient-video" id="ambientVideo" muted loop playsinline preload="none" poster="img/projects/inspiration.webp" aria-hidden="true">
+          <source src="media/inspiration.mp4" type="video/mp4">
+        </video>
+      </div>
+      <figcaption class="inspiration-card__caption">
+        <span class="card-kicker">Loop / 灵感成型</span>
+        <p>散落的想法，<br>慢慢聚成结构。</p>
+        <span class="inspiration-card__hint" id="videoHint">静音循环 · 滚动到此处播放</span>
+      </figcaption>
+    </figure>
   </section>
 
   <hr class="rule wrap" style="border:0">
@@ -250,6 +282,10 @@
         <p>我相信开源的价值不在 star 数，而在有人真的把它装进了自己的日常。所以我更愿意把时间留给文档、可复现的构建过程，和那些不出彩却必须正确的细节，而不是追一个新框架。</p>
       </div>
       <div class="about-aside reveal">
+        <figure class="model3d" id="model3d" data-model="media/planet.glb" data-interactive="true" data-cam-y="0.37" data-cam-z="2" role="button" tabindex="0" aria-label="3D 星环星球：点击旋转一圈并跳到下一个板块，也可以拖拽旋转">
+          <img class="model3d__fallback" src="img/planet-poster.webp" alt="" width="96" height="96" decoding="async">
+          <figcaption class="model3d__hint" id="model3dHint">3D · 点击旋转并跳转</figcaption>
+        </figure>
         <div class="ability">
           <h3><span>01</span>AI 应用工程</h3>
           <p>把模型能力接进真实流程：工作流编排、结果可验证、失败可回退，而不只停在调用一次 API。</p>
@@ -336,18 +372,6 @@
         <div class="card__tags" style="margin-top:18px"><span class="tag">技术论坛</span><span class="tag">国际局势</span><span class="tag">公众号写作</span></div>
       </article>
 
-      <figure class="card inspiration-card reveal">
-        <div class="inspiration-card__media">
-          <video class="ambient-video" id="ambientVideo" muted loop playsinline preload="none" poster="img/projects/inspiration.webp" aria-hidden="true">
-            <source src="media/inspiration.mp4" type="video/mp4">
-          </video>
-        </div>
-        <figcaption class="inspiration-card__caption">
-          <span class="card-kicker">Loop / 灵感成型</span>
-          <p>散落的想法，<br>慢慢聚成结构。</p>
-          <span class="inspiration-card__hint" id="videoHint">静音循环 · 滚动到此处播放</span>
-        </figcaption>
-      </figure>
     </div>
   </section>
 
@@ -359,9 +383,9 @@
       <p class="section-lede">不写虚的。下面每个数字都能在 GitHub 公开资料里核对。</p>
     </header>
     <div class="numbers reveal">
-      <div class="number"><div class="number__value">14</div><div class="number__label">个公开仓库</div><div class="number__note">PUBLIC REPOS</div></div>
-      <div class="number"><div class="number__value">2,000<span class="unit">+</span></div><div class="number__label">次公开提交</div><div class="number__note">PUBLIC COMMITS</div></div>
-      <div class="number"><div class="number__value">6</div><div class="number__label">个近月仍在更新</div><div class="number__note">ACTIVE PROJECTS</div></div>
+      <div class="number"><div class="number__value"><span data-count="14">14</span></div><div class="number__label">个公开仓库</div><div class="number__note">PUBLIC REPOS</div></div>
+      <div class="number"><div class="number__value"><span data-count="2000">2,000</span><span class="unit">+</span></div><div class="number__label">次公开提交</div><div class="number__note">PUBLIC COMMITS</div></div>
+      <div class="number"><div class="number__value"><span data-count="6">6</span></div><div class="number__label">个近月仍在更新</div><div class="number__note">ACTIVE PROJECTS</div></div>
       <div class="number"><div class="number__value">2018</div><div class="number__label">起公开构建</div><div class="number__note">SINCE</div></div>
     </div>
     <p class="numbers-note">数据来自 GitHub 公开资料 · 提交数按 <a href="https://github.com/search?q=author%3AChaniug&type=commits" target="_blank" rel="noopener noreferrer">author:Chaniug</a> 公开提交统计 · 截至 2026 年 11 月</p>

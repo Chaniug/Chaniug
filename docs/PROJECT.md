@@ -26,7 +26,10 @@ css/app.css             唯一生效的样式表（设计令牌 / 双主题 / Be
 js/app.js               唯一生效的脚本（主题 / 签名 / 揭示 / 进度 / 导航 / 弹窗）
 img/projects/*.webp     4 张项目封面（AI 生成，已裁除水印，每张 12–51 KB）
 img/og-card.png         1200×630 社交分享卡
-media/inspiration.mp4   5 秒静音循环装饰视频（142 KB，960×548，H.264，已去音轨 + faststart）
+media/inspiration.mp4   5 秒静音循环装饰视频（142 KB，960×548，H.264，已去音轨 + faststart），位于 Hero 正下方
+media/planet.glb        3D 星环星球（867 KB，meshopt + WebP 压缩，源 46.2 MB）
+img/planet-poster.webp  3D 兜底静态图（透明底，16 KB）
+vendor/three/           three.js r170 本地化：three.module.min.js + GLTFLoader + BufferGeometryUtils + meshopt 解码器（MIT，共 848 KB）
 img/valkjin.svg         签名源文件（已内联进 index.html）
 img/avatar.webp         头像 / apple-touch-icon
 data/modals.json        旧版弹窗数据，新页面未使用
@@ -40,7 +43,7 @@ index.legacy.html       2025 深色科技风旧版存档，可随时回滚
 ## 3. 设计系统要点
 
 - **令牌集中在 `css/app.css` 的 `:root` 与 `:root[data-theme="dark"]`**：颜色、阴影、圆角、字体、间距、容器宽度。
-- **主题切换**：`localStorage` 持久化，首次访问跟随 `prefers-color-scheme`；支持 View Transitions，尊重 `prefers-reduced-motion`。
+- **主题切换**：默认深色（近黑底 `#05070a` + 珊瑚红主强调 + 冷青 `#5ee6d0` 数据辅助色），浅色可手动切换；`localStorage` 持久化，支持 View Transitions，尊重 `prefers-reduced-motion`。
 - **版式**：`clamp()` 流式字号、12 列 Bento Grid、`container-type: inline-size` 卡片容器查询、`text-wrap: balance`。
 - **动效克制**：入场只用独立 `translate` 属性做 14px 位移，内容始终可见；卡片 hover 用 `transform` 微位移，两者互不冲突。
 - **可访问性**：skip link、语义标签、`focus-visible`、`aria-*`、原生 `<dialog>`、对比度 ≥ 4.5:1、reduced-motion 与 print 样式。
@@ -70,6 +73,9 @@ index.legacy.html       2025 深色科技风旧版存档，可随时回滚
 | 移动端菜单 | 汉堡按钮 + `aria-expanded`，点链接或 ESC 收起 |
 | 复制邮箱 | Clipboard API，失败回退 `execCommand`，带 toast |
 | 彩蛋弹窗 | `dialog.showModal()`，ESC / 点遮罩 / 关闭按钮均可退出 |
+| 3D 模型 | `[data-model]` 元素进入视口才动态 `import()` three.js（import map 指向本地 vendor）；Hero 星球带鼠标视差，About 卡片可拖拽、点击旋转一圈并跳到下一板块；不支持 WebGL / 减少动效 / 加载失败时显示静态图 |
+| 卡片倾斜 | 仅鼠标设备启用，CSS 变量驱动 perspective 旋转与高光，不与 hover 位移冲突 |
+| 数字滚动 | `[data-count]` 进入视口后 easeOutCubic 计数 |
 
 ---
 
