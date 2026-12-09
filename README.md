@@ -9,7 +9,7 @@
 </p>
 
 <p align="center">
-  <a href="https://my.valk.ccwu.cc/" target="_blank">🌐 个人主页</a> ·
+  <a href="https://my.valkjin.top/" target="_blank">🌐 个人主页</a> ·
   <a href="https://x.com/valkjin" target="_blank">🐦 X (Twitter)</a> ·
   <a href="https://t.me/valkjin" target="_blank">✈️ Telegram</a> ·
   <a href="mailto:cheniug99@gmail.com">📫 邮箱</a>
@@ -49,7 +49,7 @@ Full-Stack Engineer & Indie Developer，热爱前沿技术，专注 AI、前端�
 
 <div align="center">
 
-<a href="https://my.valk.ccwu.cc/" target="_blank">
+<a href="https://my.valkjin.top/" target="_blank">
   <img src="https://img.shields.io/badge/🌟-Chaniug_个人主页-7B68EE?style=for-the-badge&logo=vercel&logoColor=white&labelColor=1a1b27" alt="Chaniug 个人主页" />
 </a>
 
@@ -65,8 +65,8 @@ Full-Stack Engineer & Indie Developer，热爱前沿技术，专注 AI、前端�
 <br/>
 <br/>
 
-<a href="https://my.valk.ccwu.cc/" target="_blank">
-  <img src="https://img.shields.io/badge/🔗_在线访问-my.valk.ccwu.cc-blueviolet?style=flat-square" alt="在线访问" />
+<a href="https://my.valkjin.top/" target="_blank">
+  <img src="https://img.shields.io/badge/🔗_在线访问-my.valkjin.top-blueviolet?style=flat-square" alt="在线访问" />
 </a>
 <a href="https://github.com/Chaniug/Chaniug" target="_blank">
   <img src="https://img.shields.io/badge/📂_源代码-GitHub-181717?style=flat-square&logo=github" alt="源代码" />
@@ -91,7 +91,7 @@ Full-Stack Engineer & Indie Developer，热爱前沿技术，专注 AI、前端�
 ## 📬 联系我 | Connect with Me
 
 <p align="center">
-  <a href="https://my.valk.ccwu.cc/"><img src="https://img.shields.io/badge/个人主页-my.valk.ccwu.cc-blueviolet?style=for-the-badge&logo=firefox-browser" /></a>
+  <a href="https://my.valkjin.top/"><img src="https://img.shields.io/badge/个人主页-my.valkjin.top-blueviolet?style=for-the-badge&logo=firefox-browser" /></a>
   <a href="https://x.com/valkjin"><img src="https://img.shields.io/badge/X(Twitter)-@valkjin-1DA1F2?style=for-the-badge&logo=x" /></a>
   <a href="https://t.me/valkjin"><img src="https://img.shields.io/badge/Telegram-@valkjin-26A5E4?style=for-the-badge&logo=telegram" /></a>
   <a href="mailto:cheniug99@gmail.com"><img src="https://img.shields.io/badge/邮箱-cheniug99@gmail.com-D14836?style=for-the-badge&logo=gmail&logoColor=white" /></a>
